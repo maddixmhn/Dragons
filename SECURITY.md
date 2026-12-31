@@ -1,0 +1,2 @@
+# Security
+This starter contains public demo data only. The optional local SQLite API is read-only, not an authenticated production service. Do not place API keys/database files in Git; the ignore rules and private storage are mandatory. For a vulnerability, use GitHub private vulnerability reporting if enabled, or open an issue without exploit, secrets or personal data and request a secure channel. Production writes, authentication, payments, booking, user data and industry-specific obligations require independent implementation/review before deployment.
