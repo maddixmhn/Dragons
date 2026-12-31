@@ -3,5 +3,34 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": true
+  "trailingSlash": true,
+  "git": {
+    "deploymentEnabled": {
+      "arrax": false,
+      "balerion": false,
+      "cannibal": false,
+      "caraxes": false,
+      "dreamfyre": false,
+      "drogon": false,
+      "grey-ghost": false,
+      "meleys": false,
+      "meraxes": false,
+      "moondancer": false,
+      "morning": false,
+      "quicksilver": false,
+      "rhaegal": false,
+      "seasmoke": false,
+      "sheepstealer": false,
+      "silverwing": false,
+      "stormcloud": false,
+      "sunfyre": false,
+      "syrax": false,
+      "tessarion": false,
+      "tyraxes": false,
+      "vermax": false,
+      "vermithor": false,
+      "vhagar": false,
+      "viserion": false
+    }
+  }
 }
