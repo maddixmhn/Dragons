@@ -1,0 +1,152 @@
+{
+  "balerion": {
+    "en": "Isometric enterprise infrastructure linked by resilient network paths",
+    "fa": "شبکه ایزومتریک زیرساخت سازمانی و مسیرهای ارتباطی",
+    "width": 800,
+    "height": 560
+  },
+  "dreamfyre": {
+    "en": "Three editorial portfolio plates with abstract geometry and visual rhythm",
+    "fa": "سه صفحه نمونه‌کار سردبیری با هندسه و ریتم بصری",
+    "width": 800,
+    "height": 560
+  },
+  "rhaegal": {
+    "en": "Regenerative landscape with layered hills, trees and climate impact indicator",
+    "fa": "چشم‌انداز بازآفرینی طبیعت و نشانگر اثر اقلیمی",
+    "width": 800,
+    "height": 560
+  },
+  "vhagar": {
+    "en": "Technical factory elevation with robotic workcell, conveyor and crane",
+    "fa": "نمای فنی کارخانه با ربات، نوار نقاله و جرثقیل",
+    "width": 800,
+    "height": 560
+  },
+  "meraxes": {
+    "en": "Modern corporate headquarters with strategic business metrics",
+    "fa": "معماری مدرن مقر شرکت و شاخص‌های راهبردی",
+    "width": 800,
+    "height": 560
+  },
+  "drogon": {
+    "en": "Studio product display with sculpted fragrance bottle, woven bag and gift box",
+    "fa": "چیدمان استودیویی بطری، کیف و جعبه هدیه",
+    "width": 800,
+    "height": 560
+  },
+  "viserion": {
+    "en": "Refined gold pendant with a faceted gemstone against midnight textile",
+    "fa": "گردنبند طلایی با نگین تراش‌خورده روی زمینه تیره",
+    "width": 800,
+    "height": 560
+  },
+  "caraxes": {
+    "en": "Dynamic training silhouette with pace and session progress indicators",
+    "fa": "سیلوئت حرکت ورزشی با نشانگر سرعت و پیشرفت تمرین",
+    "width": 800,
+    "height": 560
+  },
+  "syrax": {
+    "en": "Project workspace showing tasks, trend charts and productivity summary",
+    "fa": "فضای مدیریت پروژه با فهرست کارها و نمودارهای عملکرد",
+    "width": 800,
+    "height": 560
+  },
+  "meleys": {
+    "en": "Editorial fashion studies: tailored outerwear and evening dress",
+    "fa": "دو مطالعه مد سردبیری با کت برش‌خورده و لباس شب",
+    "width": 800,
+    "height": 560
+  },
+  "sunfyre": {
+    "en": "A skincare still life in warm glass, ceramics and botanical textures",
+    "fa": "چیدمان مراقبت پوست با شیشه گرم، سرامیک و برگ‌های گیاهی",
+    "width": 800,
+    "height": 560
+  },
+  "vermithor": {
+    "en": "Portfolio dashboard with trendline, asset allocation ring and metrics",
+    "fa": "داشبورد سبد مالی با روند، نمودار تخصیص دارایی و شاخص‌ها",
+    "width": 800,
+    "height": 560
+  },
+  "silverwing": {
+    "en": "Care-team illustration with appointment records and clinic information",
+    "fa": "تصویر تیم درمان همراه کارت نوبت و اطلاعات کلینیک",
+    "width": 800,
+    "height": 560
+  },
+  "seasmoke": {
+    "en": "Route map over an isometric container distribution yard",
+    "fa": "نقشه مسیر لجستیک و محوطه توزیع کانتینر ایزومتریک",
+    "width": 800,
+    "height": 560
+  },
+  "tessarion": {
+    "en": "Course learning workspace with modules and individual progress",
+    "fa": "فضای یادگیری دوره با ماژول‌ها و پیشرفت دانشجو",
+    "width": 800,
+    "height": 560
+  },
+  "moondancer": {
+    "en": "Atmospheric event stage, audience and admission ticket",
+    "fa": "صحنه رویداد، حاضران و بلیت ورود",
+    "width": 800,
+    "height": 560
+  },
+  "vermax": {
+    "en": "Topographic travel journey through mountain trails and route markers",
+    "fa": "سفر کوهستانی با نقشه توپوگرافیک و نشانگر مسیر",
+    "width": 800,
+    "height": 560
+  },
+  "arrax": {
+    "en": "Modern residential architecture with floor-area card and dimensional guides",
+    "fa": "نمای معماری خانه مدرن، کارت مساحت و خطوط اندازه‌گذاری",
+    "width": 800,
+    "height": 560
+  },
+  "tyraxes": {
+    "en": "Developer documentation UI with an example API response and integration diagram",
+    "fa": "نمای مستندات توسعه‌دهنده با پاسخ نمونه API و نمودار یکپارچه‌سازی",
+    "width": 800,
+    "height": 560
+  },
+  "stormcloud": {
+    "en": "Editorial newspaper layout with a weather panel and atmospheric map",
+    "fa": "چیدمان روزنامه همراه گزارش هواشناسی و نقشه جوی",
+    "width": 800,
+    "height": 560
+  },
+  "morning": {
+    "en": "Top-down seasonal dish with colorful produce and fine linen",
+    "fa": "بشقاب غذای فصلی از بالا با سبزیجات رنگی و رومیزی",
+    "width": 800,
+    "height": 560
+  },
+  "quicksilver": {
+    "en": "Creative studio board with kinetic graphics, form studies and identity colors",
+    "fa": "برد استودیو خلاق با مطالعه فرم، گرافیک و رنگ‌های هویت بصری",
+    "width": 800,
+    "height": 560
+  },
+  "grey-ghost": {
+    "en": "Security posture with shield, connected nodes and health telemetry",
+    "fa": "وضعیت امنیت با سپر، گره‌های شبکه و شاخص سلامت",
+    "width": 800,
+    "height": 560
+  },
+  "sheepstealer": {
+    "en": "Harvest crate with seasonal tomato, leafy greens and carrot illustrations",
+    "fa": "جعبه برداشت محصول با گوجه، سبزی برگ‌دار و هویج",
+    "width": 800,
+    "height": 560
+  },
+  "cannibal": {
+    "en": "Independent game-world portal, mountain landscape and explorer silhouette",
+    "fa": "جهان مستقل بازی با دروازه نورانی، کوهستان و سیلوئت کاوشگر",
+    "width": 800,
+    "height": 560
+  }
+}
