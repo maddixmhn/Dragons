@@ -1,13 +1,16 @@
 {
-  "name": "dragons",
-  "version": "0.1.0",
+  "name": "arx-studio",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "engines": {"node": ">=22.13.0"},
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "npm run build && node server/index.mjs",
     "start": "node server/index.mjs",
-    "test": "npm run build && node --test tests/*.test.mjs"
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "commerce": "node server/commerce-demo.mjs"
   }
 }
