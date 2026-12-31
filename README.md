@@ -2,6 +2,8 @@
 
 > Original bilingual web template concepts inspired by the names of 25 fictional dragons. Unofficial, independent and open to contributions. No franchise artwork or private client source.
 
+🌐 **[Explore all 25 live templates](https://dragons-tau.vercel.app)** · [Browse branches](https://github.com/maddixmhn/Dragons/branches)
+
 **25 categories · English + Persian · Light + Dark · 6 layouts · 7 CSS textures · Zero build dependencies**
 
 ## Quick start
@@ -11,38 +13,38 @@ npm run build   # dist/ static gallery
 npm run dev     # local gallery and shared SQLite read-only API on 127.0.0.1:3000
 npm test        # routes, content, API and catalog verification
 ```
-Deploy on Vercel using the included vercel.json (build npm run build, output dist). This is a static deployment; the optional persistent API needs its own host. No live deployment URL is claimed until one is verified.
+Deploy on Vercel using the included vercel.json (build npm run build, output dist). This is a static deployment; the optional persistent API needs its own host. Public Vercel gallery: https://dragons-tau.vercel.app — the home route and all 25 template routes returned HTTP 200 at release verification.
 
 ## Explore
 Main branch is the gallery. Each template has an independent route and named branch, with common backend and design tokens. Original CSS art and category-specific copy, light default and Persian RTL toggle, responsive and reduced-motion design.
 
 | Dragon / branch | Category | Preview |
 |---|---|---|
-| `balerion` | Enterprise / سازمانی | /templates/balerion/ |
-| `dreamfyre` | Portfolio / پورتفولیو | /templates/dreamfyre/ |
-| `rhaegal` | Sustainability / پایداری | /templates/rhaegal/ |
-| `vhagar` | Industrial / صنعتی | /templates/vhagar/ |
-| `meraxes` | Corporate / شرکتی | /templates/meraxes/ |
-| `drogon` | E-commerce / فروشگاه | /templates/drogon/ |
-| `viserion` | Luxury & jewelry / لوکس و جواهر | /templates/viserion/ |
-| `caraxes` | Fitness / تناسب اندام | /templates/caraxes/ |
-| `syrax` | SaaS / نرم‌افزار ابری | /templates/syrax/ |
-| `meleys` | Fashion / مد و پوشاک | /templates/meleys/ |
-| `sunfyre` | Beauty / زیبایی | /templates/sunfyre/ |
-| `vermithor` | Finance / مالی | /templates/vermithor/ |
-| `silverwing` | Healthcare / سلامت | /templates/silverwing/ |
-| `seasmoke` | Logistics / لجستیک | /templates/seasmoke/ |
-| `tessarion` | Education / آموزش | /templates/tessarion/ |
-| `moondancer` | Events / رویداد | /templates/moondancer/ |
-| `vermax` | Travel / گردشگری | /templates/vermax/ |
-| `arrax` | Real estate / املاک | /templates/arrax/ |
-| `tyraxes` | Developer docs / مستندات توسعه‌دهنده | /templates/tyraxes/ |
-| `stormcloud` | News & weather / خبر و هواشناسی | /templates/stormcloud/ |
-| `morning` | Restaurant / رستوران | /templates/morning/ |
-| `quicksilver` | Creative agency / آژانس خلاق | /templates/quicksilver/ |
-| `grey-ghost` | Cybersecurity / امنیت سایبری | /templates/grey-ghost/ |
-| `sheepstealer` | Farm & food / کشاورزی و غذا | /templates/sheepstealer/ |
-| `cannibal` | Gaming / بازی | /templates/cannibal/ |
+| `balerion` | Enterprise / سازمانی | [Live preview](https://dragons-tau.vercel.app/templates/balerion/) |
+| `dreamfyre` | Portfolio / پورتفولیو | [Live preview](https://dragons-tau.vercel.app/templates/dreamfyre/) |
+| `rhaegal` | Sustainability / پایداری | [Live preview](https://dragons-tau.vercel.app/templates/rhaegal/) |
+| `vhagar` | Industrial / صنعتی | [Live preview](https://dragons-tau.vercel.app/templates/vhagar/) |
+| `meraxes` | Corporate / شرکتی | [Live preview](https://dragons-tau.vercel.app/templates/meraxes/) |
+| `drogon` | E-commerce / فروشگاه | [Live preview](https://dragons-tau.vercel.app/templates/drogon/) |
+| `viserion` | Luxury & jewelry / لوکس و جواهر | [Live preview](https://dragons-tau.vercel.app/templates/viserion/) |
+| `caraxes` | Fitness / تناسب اندام | [Live preview](https://dragons-tau.vercel.app/templates/caraxes/) |
+| `syrax` | SaaS / نرم‌افزار ابری | [Live preview](https://dragons-tau.vercel.app/templates/syrax/) |
+| `meleys` | Fashion / مد و پوشاک | [Live preview](https://dragons-tau.vercel.app/templates/meleys/) |
+| `sunfyre` | Beauty / زیبایی | [Live preview](https://dragons-tau.vercel.app/templates/sunfyre/) |
+| `vermithor` | Finance / مالی | [Live preview](https://dragons-tau.vercel.app/templates/vermithor/) |
+| `silverwing` | Healthcare / سلامت | [Live preview](https://dragons-tau.vercel.app/templates/silverwing/) |
+| `seasmoke` | Logistics / لجستیک | [Live preview](https://dragons-tau.vercel.app/templates/seasmoke/) |
+| `tessarion` | Education / آموزش | [Live preview](https://dragons-tau.vercel.app/templates/tessarion/) |
+| `moondancer` | Events / رویداد | [Live preview](https://dragons-tau.vercel.app/templates/moondancer/) |
+| `vermax` | Travel / گردشگری | [Live preview](https://dragons-tau.vercel.app/templates/vermax/) |
+| `arrax` | Real estate / املاک | [Live preview](https://dragons-tau.vercel.app/templates/arrax/) |
+| `tyraxes` | Developer docs / مستندات توسعه‌دهنده | [Live preview](https://dragons-tau.vercel.app/templates/tyraxes/) |
+| `stormcloud` | News & weather / خبر و هواشناسی | [Live preview](https://dragons-tau.vercel.app/templates/stormcloud/) |
+| `morning` | Restaurant / رستوران | [Live preview](https://dragons-tau.vercel.app/templates/morning/) |
+| `quicksilver` | Creative agency / آژانس خلاق | [Live preview](https://dragons-tau.vercel.app/templates/quicksilver/) |
+| `grey-ghost` | Cybersecurity / امنیت سایبری | [Live preview](https://dragons-tau.vercel.app/templates/grey-ghost/) |
+| `sheepstealer` | Farm & food / کشاورزی و غذا | [Live preview](https://dragons-tau.vercel.app/templates/sheepstealer/) |
+| `cannibal` | Gaming / بازی | [Live preview](https://dragons-tau.vercel.app/templates/cannibal/) |
 
 ## Repository structure
 - src/catalog.mjs — categories, localized text and original visual tokens
