@@ -1,0 +1,10 @@
+import {readFileSync} from 'node:fs';
+const alts=JSON.parse(readFileSync(new URL('../public/art/manifest.json',import.meta.url),'utf8'));
+export const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+export const tr=(en,fa,tag='span')=>`<${tag} data-en="${esc(en)}" data-fa="${esc(fa)}">${esc(en)}</${tag}>`;
+export const img=(d,altEn=alts[d.slug]?.en||'',altFa=alts[d.slug]?.fa||'')=>`<div class="p-image" style="--accent:${d.accent}"><img loading="eager" decoding="async" src="/art/${d.slug}.svg" alt="${esc(altEn)}" data-alt-en="${esc(altEn)}" data-alt-fa="${esc(altFa)}" width="800" height="560"></div>`;
+export const art=(d,label='')=>`<div class="p-art">${img(d)}${label?`<span class="p-art-caption">${esc(label)}</span>`:''}</div>`;
+export const sectionTitle=(en,fa,captionEn='',captionFa='')=>`<div class="p-section-head"><h2 class="p-title">${tr(en,fa)}</h2>${captionEn?`<p>${tr(captionEn,captionFa)}</p>`:''}</div>`;
+export const btn=(en,fa,href='#features')=>`<a class="p-btn" href="${esc(href)}">${tr(en,fa)} <span aria-hidden="true">↗</span></a>`;
+export const hero=(d,inner='',eyebrowEn='',eyebrowFa='')=>`<section class="p-hero p-split"><div><p class="p-kicker">${tr(eyebrowEn||d.category,eyebrowFa||d.faCategory)}</p><h1>${tr(d.title,d.faTitle)}</h1><p class="p-lead">${tr(d.subtitle,d.faSubtitle)}</p>${btn(d.cta,d.faCta)}</div>${inner||img(d)}</section>`;
+export const h={tr,esc,art,img,sectionTitle,btn,hero};
