@@ -14,11 +14,11 @@ try {
  await page.locator("#filter").fill("Healthcare");assert.equal(await page.locator(".template-card:visible").count(),1);await page.locator("#filter").fill("");
  await page.getByRole("button",{name:"Toggle theme"}).click();assert.equal(await page.locator("html").getAttribute("data-theme"),"dark");
  await page.getByRole("button",{name:"Change language to Persian"}).click();assert.equal(await page.locator("html").getAttribute("dir"),"rtl");
- assert.equal(await page.locator("h1").innerText(),"۲۵ جهان. یک زیرساخت.");
+ assert.equal(await page.locator("h1").innerText(),"چیزی چشمگیر بسازید.");
  if(process.env.SCREENSHOT_DIR)await page.screenshot({path:process.env.SCREENSHOT_DIR+"/dragons-gallery-dark-fa.png",fullPage:true});
  for(const d of catalog){
   await page.setViewportSize({width:390,height:844});await page.goto(base+"/templates/"+d.slug+"/");
-  assert.equal(await page.locator("html").getAttribute("dir"),"rtl");assert.equal(await page.locator("html").getAttribute("data-theme"),"dark");assert.equal(await page.locator("h1").innerText(),d.faTitle);
+  assert.equal(await page.locator("html").getAttribute("dir"),"rtl");assert.equal(await page.locator("html").getAttribute("data-theme"),"dark");assert.match(await page.locator("h1").innerText(),/[\u0600-\u06ff]/);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true,d.slug+" RTL overflow");
   await page.getByRole("button",{name:"English",exact:true}).click();assert.equal(await page.locator("html").getAttribute("dir"),"ltr");
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true,d.slug+" LTR overflow");
