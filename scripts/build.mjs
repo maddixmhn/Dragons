@@ -7,6 +7,8 @@ import {groupB} from '../src/premium-group-b.mjs';
 import {groupC} from '../src/premium-group-c.mjs';
 import {fileURLToPath} from 'node:url';
 import {join} from 'node:path';
+import {registry} from '../src/registry.mjs';
+import {registryHome,registryDetail,standalone,registryManifest} from '../src/registry-pages.mjs';
 const artAlt=JSON.parse(await readFile(new URL('../public/art/manifest.json',import.meta.url),'utf8'));
 const root=fileURLToPath(new URL('../',import.meta.url)),dist=join(root,'dist');
 const renderers={...groupA,...groupB,...groupC};
@@ -15,12 +17,13 @@ function page({title,faTitle,body,extra='',d=null}){
  const own=Boolean(d&&groupA[d.slug]), nav=navs[d?.slug];
  const menu=d&&!own?`<nav class="site-menu" aria-label="Site navigation"><a href="#features">${tr('Explore','بررسی')}</a>${nav&&nav[0]!=='features'?`<a href="#${nav[0]}">${tr(nav[1],nav[2])}</a>`:''}<a href="#page-footer">${tr('Information','اطلاعات')}</a></nav>`:'';
  const brand=d&&!own?tr(d.brand,d.faBrand):'ARX STUDIO';
- const logo=d&&!own?'#main':'/gallery/';
+ const isRegistry=extra==='registry-page';
+ const logo=d&&!own?'#main':'/';
  return `<!doctype html>
 <html lang="en" dir="ltr" data-theme="light" data-title-en="${esc(title)}" data-title-fa="${esc(faTitle)}" ${d?attrs(d):''}>
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(d?.subtitle||'25 commercial bilingual website starter concepts.')}"><title>${esc(title)}</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/premium.css">${d?`<link rel="stylesheet" href="/premium-a.css"><link rel="stylesheet" href="/premium-b.css">`:''}<script src="/app.js" defer></script>${d?`<script src="/premium-a.js" defer></script><script src="/premium-b.js" defer></script><script src="/premium-c.js" defer></script>`:''}</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(d?.subtitle||(isRegistry?'Original UI component, background and motion registry with 25 commercial templates.':'25 commercial bilingual website starter concepts.'))}"><title>${esc(title)}</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/premium.css">${d?`<link rel="stylesheet" href="/premium-a.css"><link rel="stylesheet" href="/premium-b.css">`:''}<script src="/app.js" defer></script>${isRegistry?'<link rel="stylesheet" href="/registry.css"><link rel="stylesheet" href="/registry-demo.css"><script src="/registry-demo.js" defer></script><script src="/registry.js" defer></script>':''}${d?`<script src="/premium-a.js" defer></script><script src="/premium-b.js" defer></script><script src="/premium-c.js" defer></script>`:''}</head>
 <body class="${extra}"><a class="skip" href="#main">${tr('Skip to content','پرش به محتوا')}</a>
-<header><div class="shell nav"><a class="mark" href="${logo}"><i aria-hidden="true"></i><span>${brand}</span></a>${menu}<div class="actions">${d?`<a class="site-link" href="/gallery/">${tr('All templates','همه قالب‌ها')}</a>`:''}<button data-theme-toggle aria-label="Toggle theme" aria-pressed="false">☾ Dark</button><button data-lang-toggle aria-label="Change language to Persian">فارسی</button></div></div></header>
+<header><div class="shell nav"><a class="mark" href="${logo}"><i aria-hidden="true"></i><span>${brand}</span></a>${menu}<div class="actions">${!d?`<a class="site-link" href="/registry/">${tr('UI library','کتابخانه رابط')}</a><a class="site-link" href="/gallery/">${tr('Templates','قالب‌ها')}</a>`:''}${d?`<a class="site-link" href="/gallery/">${tr('All templates','همه قالب‌ها')}</a>`:''}<button data-theme-toggle aria-label="Toggle theme" aria-pressed="false">☾ Dark</button><button data-lang-toggle aria-label="Change language to Persian">فارسی</button></div></div></header>
 <main id="main" class="shell">${body}</main>
 <footer id="page-footer"><div class="shell"><a href="/gallery/">← ${tr('All 25 templates · ARX Studio','همه ۲۵ قالب · استودیو ARX')}</a>${tr('Original independent design · demo content','طراحی مستقل و اصیل · محتوای نمونه')}${d?`<small>${tr('Template codename','نام شاخه قالب')}: ${esc(d.slug)}</small>`:''}</div></footer></body></html>`;
 }
@@ -32,10 +35,23 @@ if(Object.keys(renderers).length!==25)throw Error('Expected 25 renderers');
 await rm(dist,{recursive:true,force:true});await mkdir(dist,{recursive:true});await cp(join(root,'public'),dist,{recursive:true});
 let selected='';try{selected=(await readFile(join(root,'.dragon'),'utf8')).trim()}catch(e){if(e.code!=='ENOENT')throw e}
 const selectedIndex=list.findIndex(d=>d.slug===selected);if(selected&&selectedIndex===-1)throw Error('Unknown selected dragon '+selected);
+const registryIndex=page({title:'ARX Studio · Original UI registry',faTitle:'استودیو ARX · کتابخانه رابط اصیل',extra:'registry-page',body:registryHome()});
+const registryCss=await readFile(join(root,'public','registry-demo.css'),'utf8');
+const registryJs=await readFile(join(root,'public','registry-demo.js'),'utf8');
+const registryLicense=await readFile(join(root,'LICENSE'),'utf8');
+await mkdir(join(dist,'registry','source'),{recursive:true});
+await writeFile(join(dist,'registry','index.html'),registryIndex);
+await writeFile(join(dist,'registry','manifest.json'),JSON.stringify(registryManifest(),null,2));
+for(const asset of registry){
+ const source=standalone(asset,registryCss,registryJs,registryLicense),dir=join(dist,'registry',asset.slug);
+ await mkdir(dir);
+ await writeFile(join(dir,'index.html'),page({title:asset.en+' · ARX Studio',faTitle:asset.fa+' · استودیو ARX',extra:'registry-page',body:registryDetail(asset,source)}));
+ await writeFile(join(dist,'registry','source',asset.slug+'.html'),source);
+}
 await mkdir(join(dist,'gallery'));await writeFile(join(dist,'gallery','index.html'),gallery);
-await writeFile(join(dist,'index.html'),selected?detail(list[selectedIndex]):gallery);
+await writeFile(join(dist,'index.html'),selected?detail(list[selectedIndex]):registryIndex);
 await mkdir(join(dist,'templates'));
 for(const d of list){await access(join(dist,'art',d.slug+'.svg'));const dir=join(dist,'templates',d.slug);await mkdir(dir);await writeFile(join(dir,'index.html'),detail(d))}
 await writeFile(join(dist,'catalog.json'),JSON.stringify(list,null,2));
 await writeFile(join(dist,'404.html'),page({title:'Not found | ARX Studio',faTitle:'یافت نشد | استودیو ARX',extra:'studio-gallery',body:`<section class="intro"><div><h1>404</h1><p>${tr('This template was not found.','این قالب یافت نشد.')}</p><a class="p-btn" href="/gallery/">${tr('Return to gallery','بازگشت به گالری')}</a></div></section>`}));
-console.log(`Built ${list.length} commercial templates and ARX Studio gallery`);
+console.log(`Built ${list.length} commercial templates, ARX Studio gallery and ${registry.length} registry assets`);
