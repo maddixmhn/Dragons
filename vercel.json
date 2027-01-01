@@ -8,6 +8,7 @@
     "deploymentEnabled": {
       "feat/original-ui-registry": false,
       "feat/category-workbench-casebook": false,
+      "feat/studio-integration": false,
       "arrax": false,
       "balerion": false,
       "cannibal": false,
