@@ -5,7 +5,7 @@ Category: **Sustainability** · Codename/branch: `rhaegal` · Route: `/templates
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/rhaegal)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/rhaegal/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/rhaegal/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview

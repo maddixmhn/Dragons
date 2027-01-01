@@ -5,7 +5,7 @@ Category: **Cybersecurity** · Codename/branch: `grey-ghost` · Route: `/templat
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/grey-ghost)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/grey-ghost/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/grey-ghost/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview
