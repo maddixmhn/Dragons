@@ -5,7 +5,7 @@ Category: **Farm & food** · Codename/branch: `sheepstealer` · Route: `/templat
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/sheepstealer)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/sheepstealer/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/sheepstealer/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview
