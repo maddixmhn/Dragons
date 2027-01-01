@@ -5,7 +5,7 @@ Category: **E-commerce** · Codename/branch: `drogon` · Route: `/templates/drog
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/drogon)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/drogon/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/drogon/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview
