@@ -5,7 +5,7 @@ Category: **Gaming** · Codename/branch: `cannibal` · Route: `/templates/cannib
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/cannibal)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/cannibal/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/cannibal/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview
