@@ -12,8 +12,10 @@ function render() {
   controls.theme?.setAttribute("aria-label",lang==="fa"?"تغییر تم":"Toggle theme");controls.lang?.setAttribute("aria-label",lang==="fa"?"English":"Change language to Persian");
   document.querySelectorAll("[data-en][data-fa]").forEach(e=>e.textContent=e.dataset[lang]);
   document.querySelectorAll("[data-placeholder-en]").forEach(e=>e.placeholder=e.dataset[lang==="fa"?"placeholderFa":"placeholderEn"]);
+  document.querySelectorAll("[data-alt-en]").forEach(e=>e.alt=e.dataset[lang==="fa"?"altFa":"altEn"]);
   document.title = root.dataset[lang==="fa"?"titleFa":"titleEn"] || document.title;
   filterGallery();
+  document.dispatchEvent(new CustomEvent("dragons:language",{detail:{lang,theme}}));
 }
 controls.theme?.addEventListener("click",()=>{theme=theme==="dark"?"light":"dark";safeStorage("dragons-theme",theme);render()});
 controls.lang?.addEventListener("click",()=>{lang=lang==="en"?"fa":"en";safeStorage("dragons-language",lang);render()});
