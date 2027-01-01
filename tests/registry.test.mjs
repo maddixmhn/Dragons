@@ -1,11 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {read,selectedCategory,expectedRoot} from './category-root.mjs';
 import {registry,categories} from '../src/registry.mjs';
 import {demo} from '../src/registry-pages.mjs';
 import {esc} from '../src/premium-helpers.mjs';
 import {database,app} from '../server/index.mjs';
-const read=(p)=>readFile(new URL('../'+p,import.meta.url),'utf8');
 test('registry has 24 unique original typed assets, bilingual metadata and no external dependency',()=>{
  assert.deepEqual(Object.keys(categories),['component','background','effect']);
  assert.equal(registry.length,24);assert.equal(new Set(registry.map(a=>a.slug)).size,24);
@@ -14,7 +13,7 @@ test('registry has 24 unique original typed assets, bilingual metadata and no ex
 });
 test('all source downloads and visible code are exact, derived from identical demo markup',async()=>{
  const home=await read('dist/registry/index.html'), root=await read('dist/index.html');
- assert.equal(home,root);assert.equal((home.match(/class="registry-card"/g)||[]).length,24);
+ assert.equal(root,await expectedRoot(await selectedCategory(),home));assert.equal((home.match(/class="registry-card"/g)||[]).length,24);
  const manifest=JSON.parse(await read('dist/registry/manifest.json'));assert.equal(manifest.length,24);
  for(const a of registry){
   const html=await read('dist/registry/'+a.slug+'/index.html');
