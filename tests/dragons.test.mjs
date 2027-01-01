@@ -1,6 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { esc } from "../src/premium-helpers.mjs";
+import { brands } from "../src/premium-brands.mjs";
 import { catalog } from "../src/catalog.mjs";
 import { database, app } from "../server/index.mjs";
 test("25 unique bilingual categories, slugs and validated themes",()=>{
@@ -17,9 +19,14 @@ test("gallery links all routes and route content is bilingual, local, properly s
   assert.ok(gallery.includes('href="/templates/'+d.slug+'/"'));
   const html=await readFile(new URL("../dist/templates/"+d.slug+"/index.html",import.meta.url),"utf8");
   assert.ok(html.includes('data-title-fa=')&&html.includes('data-theme="light"')&&html.includes('lang="en" dir="ltr"'));
-  assert.ok(html.includes(d.title)&&html.includes(d.faTitle));
-  assert.ok(html.includes('href="#features"')&&html.includes('id="features"')&&html.includes('href="/gallery/"'));
-  assert.equal((html.match(/<h1>/g)||[]).length,1);
+  assert.ok(html.includes(esc(brands[d.slug][0]))&&html.includes(esc(brands[d.slug][1])),d.slug+" professional brand");
+  assert.ok(html.includes('href="/gallery/"'));
+  assert.ok((html.match(/<section\b/g)||[]).length>=3,d.slug+" sections");
+  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+  assert.equal(new Set(ids).size,ids.length,d.slug+" duplicate ID");
+  for(const a of html.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(a[1]),d.slug+" missing anchor "+a[1]);
+  assert.ok(/data-(?:a|b|p)-/.test(html),d.slug+" interaction");
+  assert.equal((html.match(/<h1(?:\s[^>]*)?>/g)||[]).length,1);
   assert.ok(!/<script[^>]*src="https?:/i.test(html));
  }
 });
@@ -33,7 +40,7 @@ test("SQLite default and API serve catalog and local static routes",async t=>{
  assert.equal((await fetch(base+"/api/templates/missing")).status,404);
  assert.equal((await fetch(base+"/api/templates",{method:"POST"})).status,405);
  assert.equal((await fetch(base+"/unknown")).status,404);
- for(const d of catalog){const result=await fetch(base+"/templates/"+d.slug+"/");assert.equal(result.status,200);assert.match(result.headers.get("content-type"),/text\/html/);assert.ok((await result.text()).includes(d.title));}
+ for(const d of catalog){const result=await fetch(base+"/templates/"+d.slug+"/");assert.equal(result.status,200);assert.match(result.headers.get("content-type"),/text\/html/);assert.ok((await result.text()).includes(esc(brands[d.slug][0])));}
  assert.equal((await fetch(base+"/")).status,200);
  assert.equal((await fetch(base+"/gallery/")).status,200);
 });
