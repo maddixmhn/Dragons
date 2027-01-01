@@ -1,6 +1,6 @@
 # Design and source provenance
 
-All code, textual demo content and gradient-based artwork in this starter are original. No existing user repository or external library source has been copied. The names are used as unofficial literary references; this project is not affiliated with the franchise, its creators or rights holders. No copied show still, insignia, typeface, story, character likeness or dragon artwork is distributed. MIT covers original software only, not the franchise names or any future third-party assets. Review naming/branding separately before commercial use.
+All code, textual demo content and gradient-based artwork in this starter are original. No existing user repository or external library source has been copied. Branch codenames are used as internal unofficial literary references, never as the commercial site brands; this project is not affiliated with the franchise, its creators or rights holders. No copied show still, insignia, typeface, story, character likeness or dragon artwork is distributed. MIT covers original software only, not the franchise names or any future third-party assets. Review naming/branding separately before commercial use.
 
 Legacy migration candidates (read-only review; not transferred):
 - [dreamfyre](https://github.com/maddixmhn/dreamfyre): GPL-3.0 LICENSE verified. Do not combine GPL-covered code with MIT-only distribution; a rights/license review or compatible reuse is necessary.

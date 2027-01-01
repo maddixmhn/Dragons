@@ -41,6 +41,6 @@ export function app({db,dist=join(project,"dist")}){
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href){
  mkdirSync(join(project,"data"),{recursive:true});const db=database(join(project,"data","dragons.sqlite"));
  const port=Number(process.env.PORT??3000);if(!Number.isInteger(port)||port<1||port>65535)throw Error("Invalid PORT");
- const server=app({db});server.listen(port,"127.0.0.1",()=>console.log(`Dragons: http://127.0.0.1:${port} (SQLite, read-only API)`));
+ const server=app({db});server.listen(port,"127.0.0.1",()=>console.log(`ARX Studio: http://127.0.0.1:${port} (SQLite, read-only API)`));
  const stop=()=>server.close(()=>db.close());process.on("SIGINT",stop);process.on("SIGTERM",stop);
 }
