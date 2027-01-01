@@ -6,6 +6,10 @@
   "trailingSlash": true,
   "git": {
     "deploymentEnabled": {
+      "feat/original-ui-registry": false,
+      "feat/category-workbench-casebook": false,
+      "feat/studio-integration": false,
+      "fix/category-root-test-compatibility": false,
       "arrax": false,
       "balerion": false,
       "cannibal": false,
