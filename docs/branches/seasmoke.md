@@ -5,7 +5,7 @@ Category: **Logistics** · Codename/branch: `seasmoke` · Route: `/templates/sea
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/seasmoke)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/seasmoke/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/seasmoke/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview
