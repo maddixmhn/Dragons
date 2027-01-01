@@ -5,7 +5,7 @@ Category: **Events** · Codename/branch: `moondancer` · Route: `/templates/moon
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/moondancer)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/moondancer/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/moondancer/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview
