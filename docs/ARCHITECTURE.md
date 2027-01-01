@@ -1,6 +1,6 @@
 # ARX Studio: one foundation / 25 directions
 
-Repository: https://github.com/maddixmhn/arx-studio. Existing Vercel preview: https://dragons-tau.vercel.app; verify the actual deployed SHA.
+Repository: https://github.com/maddixmhn/arx-studio. Existing Vercel preview: https://studio.maddix.ir; verify the actual deployed SHA.
 
 - **Static gallery:** Node build writes dist/index.html and dist/templates/<slug>/index.html. The Vercel configuration deploys this generated directory. No build-time packages or network dependency. Browser JS handles language/theme, gallery search and category-specific local interactions; English/light default. Each category renderer belongs to one of the three independent premium modules. Original artwork is in public/art; each has bilingual alt metadata.
 - **Shared backend:** native Node HTTP API and SQLite via node:sqlite, schema contains only public template metadata, parameterized selectors, transaction seed. Local only by default, binds 127.0.0.1. Database is excluded from Git. Node >=22.13 required, node:sqlite may be experimental on certain releases.

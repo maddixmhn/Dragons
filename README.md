@@ -11,7 +11,7 @@ npm run build   # dist/ static gallery
 npm run dev     # local gallery and shared SQLite read-only API on 127.0.0.1:3000
 npm test        # routes, content, API and catalog verification
 ```
-Repository: https://github.com/maddixmhn/arx-studio. Preview: https://dragons-tau.vercel.app (existing Vercel URL; verify deployed SHA against this revision before claiming v0.2 is live). Deploy on Vercel using the included vercel.json (build npm run build, output dist). This is a static deployment; the optional persistent API needs its own host.
+Repository: https://github.com/maddixmhn/arx-studio. Preview: https://studio.maddix.ir (existing Vercel URL; verify deployed SHA against this revision before claiming v0.2 is live). Deploy on Vercel using the included vercel.json (build npm run build, output dist). This is a static deployment; the optional persistent API needs its own host.
 
 ## Explore
 Main branch is the gallery. Each template has an independent route and named branch, with common backend and design tokens. Original professional visuals and distinct category-specific layouts with working local interactions, light default, Persian RTL toggle, responsive and reduced-motion design. The demo frontends are not complete production backends. Each branch has a dedicated category guide under docs/templates/ and a prepared branch-root README in docs/branches/<slug>.md.
