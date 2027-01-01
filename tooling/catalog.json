@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "note": "Reference catalog, not installed dependencies or executable MCP configuration; every integration is optional and separately reviewed.",
+  "shared": {
+    "ui": "https://github.com/shadcn-ui/ui",
+    "accessibility": "https://github.com/radix-ui/primitives",
+    "i18n": "https://github.com/i18next/i18next",
+    "persian_font": "https://github.com/rastikerdar/vazirmatn",
+    "tests": "https://github.com/microsoft/playwright",
+    "skills": [
+      "https://github.com/openai/skills",
+      "https://github.com/anthropics/skills",
+      "https://github.com/vercel-labs/agent-skills",
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    ],
+    "mcp_sdk": "https://github.com/modelcontextprotocol/typescript-sdk"
+  },
+  "categories": {
+    "balerion": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "OpenTelemetry",
+        "url": "https://github.com/open-telemetry/opentelemetry-js"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/TanStack/query",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "dreamfyre": {
+      "framework": {
+        "name": "Astro",
+        "url": "https://github.com/withastro/astro"
+      },
+      "domain_reference": {
+        "name": "Motion",
+        "url": "https://github.com/motiondivision/motion"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/pmndrs/react-three-fiber",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "rhaegal": {
+      "framework": {
+        "name": "Astro",
+        "url": "https://github.com/withastro/astro"
+      },
+      "domain_reference": {
+        "name": "Chart.js",
+        "url": "https://github.com/chartjs/Chart.js"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/recharts/recharts",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "vhagar": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "Hono",
+        "url": "https://github.com/honojs/hono"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/TanStack/table",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "meraxes": {
+      "framework": {
+        "name": "Astro",
+        "url": "https://github.com/withastro/astro"
+      },
+      "domain_reference": {
+        "name": "Payload CMS",
+        "url": "https://github.com/payloadcms/payload"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/TryGhost/Ghost",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "drogon": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "Bagisto",
+        "url": "https://github.com/bagisto/bagisto"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/vercel/commerce",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "viserion": {
+      "framework": {
+        "name": "Astro",
+        "url": "https://github.com/withastro/astro"
+      },
+      "domain_reference": {
+        "name": "Vercel Commerce",
+        "url": "https://github.com/vercel/commerce"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/motiondivision/motion",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "caraxes": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "FullCalendar",
+        "url": "https://github.com/fullcalendar/fullcalendar"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/TanStack/query",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "syrax": {
+      "framework": {
+        "name": "React",
+        "url": "https://github.com/facebook/react"
+      },
+      "domain_reference": {
+        "name": "Hono",
+        "url": "https://github.com/honojs/hono"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/TanStack/query",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "meleys": {
+      "framework": {
+        "name": "Astro",
+        "url": "https://github.com/withastro/astro"
+      },
+      "domain_reference": {
+        "name": "Vercel Commerce",
+        "url": "https://github.com/vercel/commerce"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/motiondivision/motion",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "sunfyre": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "Payload CMS",
+        "url": "https://github.com/payloadcms/payload"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/fullcalendar/fullcalendar",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "vermithor": {
+      "framework": {
+        "name": "React",
+        "url": "https://github.com/facebook/react"
+      },
+      "domain_reference": {
+        "name": "Chart.js",
+        "url": "https://github.com/chartjs/Chart.js"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/recharts/recharts",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "silverwing": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "FullCalendar",
+        "url": "https://github.com/fullcalendar/fullcalendar"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/radix-ui/primitives",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "seasmoke": {
+      "framework": {
+        "name": "Hono",
+        "url": "https://github.com/honojs/hono"
+      },
+      "domain_reference": {
+        "name": "TanStack Query",
+        "url": "https://github.com/TanStack/query"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/Leaflet/Leaflet",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "tessarion": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "Moodle",
+        "url": "https://github.com/moodle/moodle"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/TanStack/query",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "moondancer": {
+      "framework": {
+        "name": "React",
+        "url": "https://github.com/facebook/react"
+      },
+      "domain_reference": {
+        "name": "FullCalendar",
+        "url": "https://github.com/fullcalendar/fullcalendar"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/radix-ui/primitives",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "vermax": {
+      "framework": {
+        "name": "Astro",
+        "url": "https://github.com/withastro/astro"
+      },
+      "domain_reference": {
+        "name": "Leaflet",
+        "url": "https://github.com/Leaflet/Leaflet"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/maplibre/maplibre-gl-js",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "arrax": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "TanStack Table",
+        "url": "https://github.com/TanStack/table"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/Leaflet/Leaflet",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "tyraxes": {
+      "framework": {
+        "name": "Docusaurus",
+        "url": "https://github.com/meta/docusaurus"
+      },
+      "domain_reference": {
+        "name": "Nextra",
+        "url": "https://github.com/shuding/nextra"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "optional_plugin_or_component": "https://github.com/ueberdosis/tiptap",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "stormcloud": {
+      "framework": {
+        "name": "Astro",
+        "url": "https://github.com/withastro/astro"
+      },
+      "domain_reference": {
+        "name": "Ghost",
+        "url": "https://github.com/TryGhost/Ghost"
+      },
+      "mcp_reference": "https://github.com/modelcontextprotocol/servers",
+      "optional_plugin_or_component": "https://github.com/chartjs/Chart.js",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "morning": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "Payload CMS",
+        "url": "https://github.com/payloadcms/payload"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/fullcalendar/fullcalendar",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "quicksilver": {
+      "framework": {
+        "name": "Astro",
+        "url": "https://github.com/withastro/astro"
+      },
+      "domain_reference": {
+        "name": "Motion",
+        "url": "https://github.com/motiondivision/motion"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/pmndrs/react-three-fiber",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "grey-ghost": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "OWASP ASVS",
+        "url": "https://github.com/OWASP/ASVS"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/open-telemetry/opentelemetry-js",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "sheepstealer": {
+      "framework": {
+        "name": "Next.js",
+        "url": "https://github.com/vercel/next.js"
+      },
+      "domain_reference": {
+        "name": "Bagisto",
+        "url": "https://github.com/bagisto/bagisto"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/vercel/commerce",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    },
+    "cannibal": {
+      "framework": {
+        "name": "React",
+        "url": "https://github.com/facebook/react"
+      },
+      "domain_reference": {
+        "name": "React Three Fiber",
+        "url": "https://github.com/pmndrs/react-three-fiber"
+      },
+      "mcp_reference": "https://github.com/microsoft/playwright-mcp",
+      "optional_plugin_or_component": "https://github.com/mrdoob/three.js",
+      "installed": false,
+      "activation": "human-approved, least-privilege, pin version, review LICENSE and source"
+    }
+  }
+}
