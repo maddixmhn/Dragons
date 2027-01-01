@@ -5,7 +5,7 @@ Category: **Healthcare** · Codename/branch: `silverwing` · Route: `/templates/
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/silverwing)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/silverwing/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/silverwing/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview

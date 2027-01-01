@@ -5,7 +5,7 @@ Category: **Fashion** · Codename/branch: `meleys` · Route: `/templates/meleys/
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/meleys)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/meleys/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/meleys/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview
