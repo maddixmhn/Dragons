@@ -5,7 +5,7 @@ Category: **Industrial** · Codename/branch: `vhagar` · Route: `/templates/vhag
 **ARX Studio** · Open source commercial website starter
 
 - Repository: [maddixmhn/arx-studio](https://github.com/maddixmhn/arx-studio/tree/vhagar)
-- Gallery preview: [Existing Vercel deployment](https://dragons-tau.vercel.app/templates/vhagar/) (verify published revision)
+- Gallery preview: [Existing Vercel deployment](https://studio.maddix.ir/templates/vhagar/) (verify published revision)
 - Current demo uses the original shared static workspace; no dependency or integration is installed merely by being listed below.
 
 ## Implemented preview
