@@ -1,4 +1,4 @@
-# ARX STUDIO — 25 commercial website templates
+# ARX STUDIO — Original UI registry & 25 commercial templates
 
 > Original bilingual commercial website starter concepts. Fictional dragon names are internal branch codenames and palette inspirations only. Independent and open to contributions; no franchise artwork or private client source.
 
@@ -11,10 +11,16 @@ npm run build   # dist/ static gallery
 npm run dev     # local gallery and shared SQLite read-only API on 127.0.0.1:3000
 npm test        # routes, content, API and catalog verification
 ```
-Repository: https://github.com/maddixmhn/arx-studio. Preview: https://dragons-tau.vercel.app (existing Vercel URL; verify deployed SHA against this revision before claiming v0.2 is live). Deploy on Vercel using the included vercel.json (build npm run build, output dist). This is a static deployment; the optional persistent API needs its own host.
+Repository: https://github.com/maddixmhn/arx-studio. Existing preview: https://arx-studio-maddix.vercel.app (verify deployed SHA before claiming the registry is live). Deploy on Vercel using the included vercel.json (build npm run build, output dist). This is a static deployment; the optional persistent API needs its own host.
+
+## UI registry
+
+The studio landing page also exposes 24 original, dependency-free UI assets at `/registry/`: 12 components, six backgrounds and six motion effects. Each item has a localized detail route, a live preview, a width/accent control, a complete downloadable standalone HTML file and code-copy view. The catalog can be filtered by type or searched in English and Persian. The original 25 category routes, optional local SQLite API, and category-branch READMEs are unchanged.
+
+See [Registry architecture and QA](docs/REGISTRY.md) for the asset index, source contract, limits and test commands.
 
 ## Explore
-Main branch is the gallery. Each template has an independent route and named branch, with common backend and design tokens. Original professional visuals and distinct category-specific layouts with working local interactions, light default, Persian RTL toggle, responsive and reduced-motion design. The demo frontends are not complete production backends. Each branch has a dedicated category guide under docs/templates/ and a prepared branch-root README in docs/branches/<slug>.md.
+Main branch is the studio landing page; the original template gallery remains at /gallery/. Each template has an independent route and named branch, with common backend and design tokens. Original professional visuals and distinct category-specific layouts with working local interactions, light default, Persian RTL toggle, responsive and reduced-motion design. The demo frontends are not complete production backends. Each branch has a dedicated category guide under docs/templates/ and a prepared branch-root README in docs/branches/<slug>.md.
 
 | Codename / branch | Category | Preview | Developer guide |
 |---|---|---|---|

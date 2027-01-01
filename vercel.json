@@ -6,6 +6,7 @@
   "trailingSlash": true,
   "git": {
     "deploymentEnabled": {
+      "feat/original-ui-registry": false,
       "arrax": false,
       "balerion": false,
       "cannibal": false,
